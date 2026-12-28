@@ -15,9 +15,9 @@ human to press the button.
 - [x] Two independent reviews complete; findings fixed or parked with rulings.
 - [x] Repository pushed to the public remote.
 - [x] Install path verified after the push (`npx skills add
-      f2025408135-cyber/glassbox` lists and installs all 12 skills).
+      moiz-73/glassbox` lists and installs all 12 skills).
 - [ ] skills.sh leaderboard registration: swap the README's static install
-      badge for `https://skills.sh/b/f2025408135-cyber/glassbox` once the
+      badge for `https://skills.sh/b/moiz-73/glassbox` once the
       leaderboard registers the repository (the endpoint returns
       "resource not found" until install telemetry aggregates).
 - [x] GitHub description + topics set (see section 4).
@@ -66,7 +66,7 @@ comment for the first 4 hours; that window decides the thread.
 4. The skills: the table, typed out readably — pick the 4 best.
 5. The boundary: "It deliberately ships no protection-defeat material — the
    boundary is the method." (This earns the trust of the people who matter.)
-6. Install: `npx skills add f2025408135-cyber/glassbox` + repo link.
+6. Install: `npx skills add moiz-73/glassbox` + repo link.
 7. Field notes: "Here's a sanitized case study of decoding an undocumented API."
 
 ### Reddit

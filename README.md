@@ -6,8 +6,8 @@ Agent skills that teach any coding agent to reverse-engineer the systems you are
 authorized to work with — methodically, with evidence at every step, and with
 clear boundaries.
 
-[![skills.sh install](https://img.shields.io/badge/skills.sh-npx%20skills%20add-black.svg)](https://github.com/f2025408135-cyber/glassbox#install)
-[![validate](https://github.com/f2025408135-cyber/glassbox/actions/workflows/validate.yml/badge.svg)](https://github.com/f2025408135-cyber/glassbox/actions/workflows/validate.yml)
+[![skills.sh install](https://img.shields.io/badge/skills.sh-npx%20skills%20add-black.svg)](https://github.com/moiz-73/glassbox#install)
+[![validate](https://github.com/moiz-73/glassbox/actions/workflows/validate.yml/badge.svg)](https://github.com/moiz-73/glassbox/actions/workflows/validate.yml)
 [![MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
 
 ![glassbox banner](assets/banner.svg)
@@ -28,7 +28,7 @@ lives in observed behavior — and reaching it takes method, not enthusiasm.
 One command, any agent that supports the open Skills format:
 
 ```bash
-npx skills add f2025408135-cyber/glassbox
+npx skills add moiz-73/glassbox
 ```
 
 Works with Claude Code, Codex, Cursor, opencode, Gemini CLI, Copilot, Windsurf,
@@ -38,7 +38,7 @@ Prefer a manual install? Clone and run the installer. The manual installers
 cover five common targets; `npx skills add` covers every harness.
 
 ```bash
-git clone https://github.com/f2025408135-cyber/glassbox
+git clone https://github.com/moiz-73/glassbox
 cd glassbox
 
 # macOS / Linux — or use --dir <path> alone for any custom skills directory
